@@ -1,0 +1,15 @@
+package com.example.ms_payment.dto;
+
+import java.math.BigDecimal;
+import java.time.LocalDateTime;
+
+public record PaymentResponse(
+
+        Long id,
+        BigDecimal amount,
+        String status,
+        Long studentId,
+        Long courseId,
+        LocalDateTime createdAt
+
+) {}

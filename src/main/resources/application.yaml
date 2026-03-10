@@ -1,0 +1,34 @@
+server:
+  port: 8041
+spring:
+  application:
+    name: ms-payment
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/postgres
+    username: postgres
+    password: 1
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+
+  liquibase:
+      enabled: true
+      change-log: classpath:liquibase/changelog-master.yml
+      drop-first: false
+      default-schema: payment
+
+
+  rabbitmq:
+      host: localhost
+      port: 5672
+      username: guest
+      password: guest
+
+card:
+  service:
+     url: http://localhost:8043
+
+

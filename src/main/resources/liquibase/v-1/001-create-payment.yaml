@@ -1,0 +1,43 @@
+databaseChangeLog:
+  - changeSet:
+      id: 050320026001
+      author: ilkin
+      changes:
+        - createTable:
+            tableName: payments
+            columns:
+
+              - column:
+                  name: id
+                  type: BIGSERIAL
+                  constraints:
+                    primaryKey: true
+                    nullable: false
+
+              - column:
+                  name: amount
+                  type: NUMERIC(10,2)
+
+              - column:
+                  name: status
+                  type: VARCHAR(20)
+
+              - column:
+                  name: student_id
+                  type: BIGINT
+
+              - column:
+                  name: course_id
+                  type: BIGINT
+
+              - column:
+                  name: canceled_at
+                  type: TIMESTAMP
+
+              - column:
+                  name: created_at
+                  type: TIMESTAMP
+
+              - column:
+                  name: updated_at
+                  type: TIMESTAMP
